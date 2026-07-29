@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Infrastructure.deps.json
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Infrastructure.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Infrastructure.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Application.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Domain.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\bin\Debug\net8.0\GradeSystem.Application.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSys.982495EE.Up2Date
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\refint\GradeSystem.Infrastructure.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\GradeSystem.Infrastructure.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Infrastructure\obj\Debug\net8.0\ref\GradeSystem.Infrastructure.dll

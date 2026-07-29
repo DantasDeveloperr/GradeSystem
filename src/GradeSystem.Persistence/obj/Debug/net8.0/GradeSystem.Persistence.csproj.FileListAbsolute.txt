@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Persistence.deps.json
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Persistence.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Persistence.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Domain.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.AssemblyInfo.cs
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSys.6A224054.Up2Date
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\refint\GradeSystem.Persistence.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\ref\GradeSystem.Persistence.dll

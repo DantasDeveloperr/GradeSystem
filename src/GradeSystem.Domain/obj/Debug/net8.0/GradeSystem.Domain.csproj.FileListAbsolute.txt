@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\bin\Debug\net8.0\GradeSystem.Domain.deps.json
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\bin\Debug\net8.0\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\bin\Debug\net8.0\GradeSystem.Domain.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\refint\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.pdb
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\ref\GradeSystem.Domain.dll

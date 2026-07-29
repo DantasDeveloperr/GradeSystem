@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B5A42BF1-E1A7-4032-BFFC-892254D3AC04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeSystem.API", "src\GradeSystem.API\GradeSystem.API.csproj", "{D868E14E-CF00-47BF-B8C3-5C30FE303D30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeSystem.Domain", "src\GradeSystem.Domain\GradeSystem.Domain.csproj", "{E65456EC-7D61-4116-AFD5-339FA2DB48D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeSystem.Application", "src\GradeSystem.Application\GradeSystem.Application.csproj", "{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeSystem.Infrastructure", "src\GradeSystem.Infrastructure\GradeSystem.Infrastructure.csproj", "{86A4C4C1-BB55-4342-86E8-49280ADA4CEA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeSystem.Persistence", "src\GradeSystem.Persistence\GradeSystem.Persistence.csproj", "{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D868E14E-CF00-47BF-B8C3-5C30FE303D30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D868E14E-CF00-47BF-B8C3-5C30FE303D30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D868E14E-CF00-47BF-B8C3-5C30FE303D30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D868E14E-CF00-47BF-B8C3-5C30FE303D30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E65456EC-7D61-4116-AFD5-339FA2DB48D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E65456EC-7D61-4116-AFD5-339FA2DB48D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E65456EC-7D61-4116-AFD5-339FA2DB48D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E65456EC-7D61-4116-AFD5-339FA2DB48D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86A4C4C1-BB55-4342-86E8-49280ADA4CEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86A4C4C1-BB55-4342-86E8-49280ADA4CEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86A4C4C1-BB55-4342-86E8-49280ADA4CEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86A4C4C1-BB55-4342-86E8-49280ADA4CEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D868E14E-CF00-47BF-B8C3-5C30FE303D30} = {B5A42BF1-E1A7-4032-BFFC-892254D3AC04}
+		{E65456EC-7D61-4116-AFD5-339FA2DB48D7} = {B5A42BF1-E1A7-4032-BFFC-892254D3AC04}
+		{E50E9B6A-ACB2-4494-B4DC-CA923DEEE061} = {B5A42BF1-E1A7-4032-BFFC-892254D3AC04}
+		{86A4C4C1-BB55-4342-86E8-49280ADA4CEA} = {B5A42BF1-E1A7-4032-BFFC-892254D3AC04}
+		{A1FDBBDF-2A14-411F-8DD9-BC21634E26A8} = {B5A42BF1-E1A7-4032-BFFC-892254D3AC04}
+	EndGlobalSection
+EndGlobal

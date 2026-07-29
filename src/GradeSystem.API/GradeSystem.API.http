@@ -1,0 +1,6 @@
+@GradeSystem.API_HostAddress = http://localhost:5062
+
+GET {{GradeSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
