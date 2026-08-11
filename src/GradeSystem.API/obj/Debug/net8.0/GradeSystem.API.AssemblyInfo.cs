@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GradeSystem.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f955bb91aebbd220f725a8aae8503e35f1f7cf6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e2b869b3721af4fdfcefa50b0a2a57e9e8eff98")]
 [assembly: System.Reflection.AssemblyProductAttribute("GradeSystem.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GradeSystem.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
