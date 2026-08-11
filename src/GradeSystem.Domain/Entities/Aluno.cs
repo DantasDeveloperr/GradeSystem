@@ -1,4 +1,5 @@
 using GradeSystem.Domain.Common;
+using GradeSystem.Domain.Enums;
 
 namespace GradeSystem.Domain.Entities;
 
@@ -14,13 +15,10 @@ public class Aluno : Entity
 
     public string Telefone { get; private set; }
 
-    // Chave estrangeira para Turma
     public Guid TurmaId { get; private set; }
 
-    // Propriedade de navegação
     public Turma Turma { get; private set; }
 
-    // Um aluno pode possuir várias notas
     public ICollection<Nota> Notas { get; private set; }
 
     public Aluno(
@@ -39,5 +37,48 @@ public class Aluno : Entity
         TurmaId = turmaId;
 
         Notas = new List<Nota>();
+    }
+
+    public decimal CalcularMedia()
+    {
+        var notasValidas = Notas
+            .Where(n =>
+                n.TipoAvaliacao == TipoAvaliacao.PrimeiraUnidade ||
+                n.TipoAvaliacao == TipoAvaliacao.SegundaUnidade ||
+                n.TipoAvaliacao == TipoAvaliacao.TerceiraUnidade)
+            .ToList();
+
+        if (notasValidas.Count == 0)
+            return 0;
+
+        return notasValidas.Average(n => n.Valor);
+    }
+
+    public SituacaoAluno ObterSituacao()
+    {
+        var media = CalcularMedia();
+
+        if (media >= 7)
+            return SituacaoAluno.Aprovado;
+
+        if (media >= 5)
+            return SituacaoAluno.Recuperacao;
+
+        return SituacaoAluno.Reprovado;
+    }
+
+    public void AdicionarOuAtualizarNota(Nota novaNota)
+    {
+        var notaExistente = Notas.FirstOrDefault(n =>
+            n.DisciplinaId == novaNota.DisciplinaId &&
+            n.TipoAvaliacao == novaNota.TipoAvaliacao);
+
+        if (notaExistente is not null)
+        {
+            notaExistente.AlterarValor(novaNota.Valor);
+            return;
+        }
+
+        Notas.Add(novaNota);
     }
 }

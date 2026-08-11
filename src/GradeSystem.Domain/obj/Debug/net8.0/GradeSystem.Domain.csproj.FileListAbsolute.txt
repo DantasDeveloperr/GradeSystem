@@ -9,3 +9,4 @@ C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeS
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\refint\GradeSystem.Domain.dll
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.pdb
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\ref\GradeSystem.Domain.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Domain\obj\Debug\net8.0\GradeSystem.Domain.sourcelink.json

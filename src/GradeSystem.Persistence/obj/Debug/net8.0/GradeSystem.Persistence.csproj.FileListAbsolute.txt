@@ -13,3 +13,6 @@ C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\G
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\refint\GradeSystem.Persistence.dll
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.pdb
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\ref\GradeSystem.Persistence.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.sourcelink.json
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\bin\Debug\net8.0\GradeSystem.Persistence.runtimeconfig.json
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Persistence\obj\Debug\net8.0\GradeSystem.Persistence.genruntimeconfig.cache

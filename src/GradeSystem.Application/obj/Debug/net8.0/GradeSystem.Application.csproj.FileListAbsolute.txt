@@ -13,3 +13,4 @@ C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Application\obj\Debug\net8.0\G
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Application\obj\Debug\net8.0\refint\GradeSystem.Application.dll
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Application\obj\Debug\net8.0\GradeSystem.Application.pdb
 C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Application\obj\Debug\net8.0\ref\GradeSystem.Application.dll
+C:\Users\User\Desktop\GradeSystem\src\GradeSystem.Application\obj\Debug\net8.0\GradeSystem.Application.sourcelink.json
