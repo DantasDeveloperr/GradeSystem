@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\GradeSystem.API.props" />
-</Project>

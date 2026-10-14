@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\GradeSystem.Domain\GradeSystem.Domain.csproj" />
+    <ProjectReference Include="..\GradeSystem.Application\GradeSystem.Application.csproj" />
   </ItemGroup>
 
   <ItemGroup>
