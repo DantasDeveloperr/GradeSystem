@@ -1,4 +1,3 @@
-
 using GradeSystem.Domain.Common;
 using GradeSystem.Domain.Enums;
 using GradeSystem.Domain.Exceptions;
@@ -19,7 +18,7 @@ public class Aluno : Entity
 
     public Guid TurmaId { get; private set; }
 
-    public Turma Turma { get; private set; }
+    public Turma Turma { get; private set; } = null!;
 
     public ICollection<Nota> Notas { get; private set; }
 

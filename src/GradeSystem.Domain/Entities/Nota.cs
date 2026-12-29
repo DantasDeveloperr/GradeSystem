@@ -16,9 +16,9 @@ public class Nota : Entity
 
     public Guid DisciplinaId { get; private set; }
 
-    public Aluno Aluno { get; private set; }
+    public Aluno Aluno { get; private set; } = null!;
 
-    public Disciplina Disciplina { get; private set; }
+    public Disciplina Disciplina { get; private set; } = null!;
 
     public Nota(
         decimal valor,

@@ -19,4 +19,12 @@ public class Disciplina : Entity
 
         Notas = new List<Nota>();
     }
+
+    public void AtualizarDados(
+        string nome,
+        string professor)
+    {
+        Nome = nome;
+        Professor = professor;
+    }
 }

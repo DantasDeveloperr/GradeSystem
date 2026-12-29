@@ -1,4 +1,3 @@
-
 using GradeSystem.API.Middlewares;
 using GradeSystem.Application.Repositories;
 using GradeSystem.Application.Services;
@@ -22,6 +21,9 @@ builder.Services.AddScoped<ITurmaService, TurmaService>();
 
 builder.Services.AddScoped<IAlunoRepository, AlunoRepository>();
 builder.Services.AddScoped<IAlunoService, AlunoService>();
+
+builder.Services.AddScoped<IDisciplinaRepository, DisciplinaRepository>();
+builder.Services.AddScoped<IDisciplinaService, DisciplinaService>();
 
 builder.Services.AddEndpointsApiExplorer();
 
